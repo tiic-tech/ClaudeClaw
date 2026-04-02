@@ -1,0 +1,41 @@
+{
+  "project": {
+    "name": "ClaudeClaw",
+    "description": "Claude Code Communication Gateway"
+  },
+  "agents": {
+    "enabled": [
+      "gateway-architect",
+      "plugin-developer",
+      "tunnel-engineer",
+      "session-capturer"
+    ],
+    "inheritFromGlobal": [
+      "planner",
+      "architect",
+      "tdd-guide",
+      "code-reviewer",
+      "security-reviewer",
+      "build-error-resolver"
+    ]
+  },
+  "skills": {
+    "enabled": [
+      "typescript-gateway"
+    ],
+    "inheritFromGlobal": [
+      "backend-patterns",
+      "security-review",
+      "tdd-workflow",
+      "verification-loop"
+    ]
+  },
+  "testing": {
+    "framework": "vitest",
+    "coverageThreshold": 80
+  },
+  "typescript": {
+    "strict": true,
+    "target": "ES2022"
+  }
+}
